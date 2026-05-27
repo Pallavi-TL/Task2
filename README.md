@@ -1,1 +1,1 @@
-This is the task 2 - 
+This is the task 2 - Laundry Mart
